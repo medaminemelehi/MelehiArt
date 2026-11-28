@@ -13,9 +13,9 @@
 
 const FR = {
   // Meta
-  'Mohammed Amine Melehi · محمد الأمين المليحي — Painter & Ceramist': 'Mohammed Amine Melehi · محمد الأمين المليحي — Peintre & Céramiste',
-  'The official portfolio of Mohammed Amine Melehi, Moroccan painter and ceramist born in Asilah in 1953. Paintings, ceramics, biography and inquiries.':
-    'Le portfolio officiel de Mohammed Amine Melehi, peintre et céramiste marocain né à Asilah en 1953. Peintures, céramiques, biographie et contact.',
+  'Mohamed Amine Melehi · محمد الأمين المليحي — Painter & Ceramist': 'Mohamed Amine Melehi · محمد الأمين المليحي — Peintre & Céramiste',
+  'The official portfolio of Mohamed Amine Melehi, Moroccan painter and ceramist born in Asilah in 1953. Paintings, ceramics, biography and inquiries.':
+    'Le portfolio officiel de Mohamed Amine Melehi, peintre et céramiste marocain né à Asilah en 1953. Peintures, céramiques, biographie et contact.',
 
   // Nav
   'Melehi Art — Home': 'Melehi Art — Accueil',
@@ -51,10 +51,10 @@ const FR = {
   'Collections': 'Collections',
   'Two languages,': 'Deux langages,',
   'one vision': 'une seule vision',
-  'Paintings by Mohammed Amine Melehi': 'Peintures de Mohammed Amine Melehi',
+  'Paintings by Mohamed Amine Melehi': 'Peintures de Mohamed Amine Melehi',
   'Acrylic on canvas & paper · 1996 – 2022': 'Acrylique sur toile & papier · 1996 – 2022',
   'Explore the collection': 'Découvrir la collection',
-  'Ceramics by Mohammed Amine Melehi': 'Céramiques de Mohammed Amine Melehi',
+  'Ceramics by Mohamed Amine Melehi': 'Céramiques de Mohamed Amine Melehi',
   'Surrealistic forms · Geometric elegance': 'Formes surréalistes · Élégance géométrique',
 
   // Home — selected works
@@ -70,12 +70,12 @@ const FR = {
   'Cairo': 'Le Caire',
 
   // Home — artist
-  'Portrait of Mohammed Amine Melehi': 'Portrait de Mohammed Amine Melehi',
+  'Portrait of Mohamed Amine Melehi': 'Portrait de Mohamed Amine Melehi',
   'The Artist': 'L’artiste',
   'Born in Asilah,': 'Né à Asilah,',
   'shaped by Morocco': 'façonné par le Maroc',
-  'Born in 1953 in the picturesque coastal town of Asilah, Mohammed Amine Melehi dedicated decades to the plastic arts — teaching, creating, and exhibiting across Morocco and around the globe.':
-    'Né en 1953 dans la pittoresque ville côtière d’Asilah, Mohammed Amine Melehi a consacré des décennies aux arts plastiques — enseignant, créant et exposant à travers le Maroc et le monde.',
+  'Born in 1953 in the picturesque coastal town of Asilah, Mohamed Amine Melehi dedicated decades to the plastic arts — teaching, creating, and exhibiting across Morocco and around the globe.':
+    'Né en 1953 dans la pittoresque ville côtière d’Asilah, Mohamed Amine Melehi a consacré des décennies aux arts plastiques — enseignant, créant et exposant à travers le Maroc et le monde.',
   'He studied at the prestigious School of Arts and Architecture of Marseille, and returned home to leave a lasting mark on Moroccan cultural life — as Professor of Plastic Arts in Asilah and head of the Ceramics and Sculpture Workshop of the International Cultural Moussem.':
     'Formé à la prestigieuse École d’Arts et d’Architecture de Marseille, il est revenu au pays pour marquer durablement la vie culturelle marocaine — comme professeur d’arts plastiques à Asilah et responsable de l’atelier de céramique et de sculpture du Moussem culturel international.',
   'Full Biography': 'Biographie complète',
@@ -84,8 +84,8 @@ const FR = {
   'Published Work': 'Publication',
   '101 Moroccan': '101 contes',
   'Folk Tales': 'populaires du Maroc',
-  'One hundred and one traditional Moroccan folk tales, lovingly collected and arranged in Asilah by Mohammed Amine Melehi.':
-    'Cent un contes populaires marocains, recueillis et mis en forme avec soin à Asilah par Mohammed Amine Melehi.',
+  'One hundred and one traditional Moroccan folk tales, lovingly collected and arranged in Asilah by Mohamed Amine Melehi.':
+    'Cent un contes populaires marocains, recueillis et mis en forme avec soin à Asilah par Mohamed Amine Melehi.',
   'A treasure trove of coastal and Moroccan heritage, bridging generations through the art of storytelling.':
     'Un trésor du patrimoine côtier et marocain, qui relie les générations par l’art du conte.',
   'Ask about the book': 'Se renseigner sur le livre',
@@ -108,8 +108,8 @@ const FR = {
   'Earth and fire,': 'La terre et le feu,',
   'shaped by hand': 'façonnés à la main',
   'In the studio · Asilah': 'Dans l’atelier · Asilah',
-  'Clay has been at the heart of Mohammed Amine Melehi’s work for more than forty years. He trained in the ceramics section of the applied arts school in Casablanca, then in Marseille, and brought that craft home to Asilah.':
-    'Depuis plus de quarante ans, l’argile est au cœur de l’œuvre de Mohammed Amine Melehi. Formé à la section céramique de l’école des arts appliqués de Casablanca, puis à Marseille, il a ramené ce savoir-faire à Asilah.',
+  'Clay has been at the heart of Mohamed Amine Melehi’s work for more than forty years. He trained in the ceramics section of the applied arts school in Casablanca, then in Marseille, and brought that craft home to Asilah.':
+    'Depuis plus de quarante ans, l’argile est au cœur de l’œuvre de Mohamed Amine Melehi. Formé à la section céramique de l’école des arts appliqués de Casablanca, puis à Marseille, il a ramené ce savoir-faire à Asilah.',
   'On the shelves of his studio, jars, minarets, flowers and spheres wait for the kiln. He prefers Moroccan clays and colours his pieces with cobalt, iron and chromate. In his forms, the domes of mausoleums meet Arabic calligraphy and the clean lines of geometry.':
     'Sur les étagères de son atelier, jarres, minarets, fleurs et sphères attendent le four. Il privilégie les argiles marocaines et colore ses pièces au cobalt, au fer et au chromate. Dans ses formes, les coupoles des mausolées rencontrent la calligraphie arabe et les lignes nettes de la géométrie.',
   'The press has called his ceramics “a living and speaking art”, and in 1999 Libération named him “a great virtuoso of ceramics”. He works with clay in summer and paints in winter, two seasons of a single practice.':
@@ -117,7 +117,7 @@ const FR = {
   'For nearly two decades he led the ceramics and sculpture workshop of the Asilah Festival. His pieces have travelled to Karlovy Vary and to Cairo, where he received a bronze medal at the 1996 International Ceramics Biennial.':
     'Pendant près de vingt ans, il a dirigé l’atelier de céramique et de sculpture du Festival d’Asilah. Ses pièces ont voyagé jusqu’à Karlovy Vary et au Caire, où il a reçu une médaille de bronze à la Biennale internationale de la céramique en 1996.',
   'Drawn from Le Matin du Sahara, Libération, Al Maghrib and Al Mithaq Al Watani, 1994 – 1999': 'D’après Le Matin du Sahara, Libération, Al Maghrib et Al Mithaq Al Watani, 1994 – 1999',
-  'Mohammed Amine Melehi shaping a ceramic piece in his studio in Asilah': 'Mohammed Amine Melehi façonnant une céramique dans son atelier à Asilah',
+  'Mohamed Amine Melehi shaping a ceramic piece in his studio in Asilah': 'Mohamed Amine Melehi façonnant une céramique dans son atelier à Asilah',
   'Acrylic on canvas': 'Acrylique sur toile',
   'Acrylic on paper': 'Acrylique sur papier',
   // Painting photo labels (views)
@@ -176,7 +176,7 @@ const FR = {
   "Read the press": "Lire la presse",
   "Interview": "Entretien",
   "Al Bayan (UAE)": "Al Bayan (Émirats arabes unis)",
-  "Mohammed Amine Melehi’s ceramics in Rabat": "Les céramiques de Mohammed Amine Melehi à Rabat",
+  "Mohamed Amine Melehi’s ceramics in Rabat": "Les céramiques de Mohamed Amine Melehi à Rabat",
   "“I do not work for the taste of an imagined audience”": "« Je ne travaille pas pour le goût d’un public imaginé »",
   "Ceramics, a living and speaking art: “the public loves quality and dislikes emptiness”": "La céramique, un art vivant et parlant : « le public aime la qualité et n’aime pas le vide »",
   "“In my painting, Arabic calligraphy meets European geometric lines”": "« Dans ma peinture, la calligraphie arabe rencontre les lignes géométriques européennes »",
@@ -232,8 +232,8 @@ const FR = {
   'Get in Touch': 'Prendre contact',
   'Let’s': 'Restons',
   'connect': 'en contact',
-  'Whether you’re interested in acquiring a piece, organizing an exhibition, or simply wish to learn more about the work of Mohammed Amine Melehi, reach out.':
-    'Que vous souhaitiez acquérir une œuvre, organiser une exposition ou simplement en savoir plus sur le travail de Mohammed Amine Melehi, écrivez-nous.',
+  'Whether you’re interested in acquiring a piece, organizing an exhibition, or simply wish to learn more about the work of Mohamed Amine Melehi, reach out.':
+    'Que vous souhaitiez acquérir une œuvre, organiser une exposition ou simplement en savoir plus sur le travail de Mohamed Amine Melehi, écrivez-nous.',
   'Email': 'E-mail',
   'Telephone': 'Téléphone',
   'Studio': 'Atelier',
@@ -255,7 +255,7 @@ const FR = {
   // Footer
   'Painter & ceramist · Asilah, Morocco': 'Peintre & céramiste · Asilah, Maroc',
   'Explore': 'Explorer',
-  '© 2026 Mohammed Amine Melehi · All rights reserved': '© 2026 Mohammed Amine Melehi · Tous droits réservés',
+  '© 2026 Mohamed Amine Melehi · All rights reserved': '© 2026 Mohamed Amine Melehi · Tous droits réservés',
   'Back to top': 'Haut de page',
 
   // Lightbox
@@ -281,8 +281,8 @@ const UI = {
     viewFull: 'View full image',
     otherViews: 'Other views of this work',
     photos: n => `${n} photographs`,
-    paintingBy: 'Painting by Mohammed Amine Melehi',
-    ceramicBy: 'Ceramic by Mohammed Amine Melehi',
+    paintingBy: 'Painting by Mohamed Amine Melehi',
+    ceramicBy: 'Ceramic by Mohamed Amine Melehi',
     formMissing: 'Please fill in your name and message.',
     formEmail: 'Please enter a valid email address.',
     formWait: 'Please wait a minute before sending another message.',
@@ -306,8 +306,8 @@ const UI = {
     viewFull: 'Voir l’image en grand',
     otherViews: 'Autres vues de cette œuvre',
     photos: n => `${n} photographies`,
-    paintingBy: 'Peinture de Mohammed Amine Melehi',
-    ceramicBy: 'Céramique de Mohammed Amine Melehi',
+    paintingBy: 'Peinture de Mohamed Amine Melehi',
+    ceramicBy: 'Céramique de Mohamed Amine Melehi',
     formMissing: 'Merci d’indiquer votre prénom et votre message.',
     formEmail: 'Merci d’indiquer une adresse e-mail valide.',
     formWait: 'Merci de patienter une minute avant d’envoyer un autre message.',
